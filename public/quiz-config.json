@@ -1,0 +1,347 @@
+{
+  "title": "Random Trivia Quiz",
+  "subtitle": "Test your knowledge with these fascinating facts!",
+  "questions": [
+    {
+      "title": "What is the only mammal that can truly fly?",
+      "options": [
+        {
+          "label": "Flying squirrel",
+          "value": 0
+        },
+        {
+          "label": "Bat",
+          "value": 1
+        },
+        {
+          "label": "Sugar glider",
+          "value": 0
+        },
+        {
+          "label": "Flying lemur",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "Which planet has the most moons?",
+      "options": [
+        {
+          "label": "Jupiter",
+          "value": 0
+        },
+        {
+          "label": "Saturn",
+          "value": 1
+        },
+        {
+          "label": "Neptune",
+          "value": 0
+        },
+        {
+          "label": "Uranus",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "What is the hardest natural substance on Earth?",
+      "options": [
+        {
+          "label": "Titanium",
+          "value": 0
+        },
+        {
+          "label": "Quartz",
+          "value": 0
+        },
+        {
+          "label": "Diamond",
+          "value": 1
+        },
+        {
+          "label": "Steel",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "How many hearts does an octopus have?",
+      "options": [
+        {
+          "label": "1",
+          "value": 0
+        },
+        {
+          "label": "2",
+          "value": 0
+        },
+        {
+          "label": "3",
+          "value": 1
+        },
+        {
+          "label": "4",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "Which country invented pizza?",
+      "options": [
+        {
+          "label": "Greece",
+          "value": 0
+        },
+        {
+          "label": "Italy",
+          "value": 1
+        },
+        {
+          "label": "France",
+          "value": 0
+        },
+        {
+          "label": "Turkey",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "What is the largest ocean on Earth?",
+      "options": [
+        {
+          "label": "Atlantic Ocean",
+          "value": 0
+        },
+        {
+          "label": "Indian Ocean",
+          "value": 0
+        },
+        {
+          "label": "Pacific Ocean",
+          "value": 1
+        },
+        {
+          "label": "Arctic Ocean",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "How many bones are in an adult human body?",
+      "options": [
+        {
+          "label": "186",
+          "value": 0
+        },
+        {
+          "label": "206",
+          "value": 1
+        },
+        {
+          "label": "226",
+          "value": 0
+        },
+        {
+          "label": "246",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "Which element has the chemical symbol 'Au'?",
+      "options": [
+        {
+          "label": "Silver",
+          "value": 0
+        },
+        {
+          "label": "Aluminum",
+          "value": 0
+        },
+        {
+          "label": "Gold",
+          "value": 1
+        },
+        {
+          "label": "Copper",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "What is the smallest country in the world?",
+      "options": [
+        {
+          "label": "Monaco",
+          "value": 0
+        },
+        {
+          "label": "Vatican City",
+          "value": 1
+        },
+        {
+          "label": "San Marino",
+          "value": 0
+        },
+        {
+          "label": "Liechtenstein",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "How many chambers does a human heart have?",
+      "options": [
+        {
+          "label": "2",
+          "value": 0
+        },
+        {
+          "label": "3",
+          "value": 0
+        },
+        {
+          "label": "4",
+          "value": 1
+        },
+        {
+          "label": "5",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "Which gas makes up about 78% of Earth's atmosphere?",
+      "options": [
+        {
+          "label": "Oxygen",
+          "value": 0
+        },
+        {
+          "label": "Nitrogen",
+          "value": 1
+        },
+        {
+          "label": "Carbon dioxide",
+          "value": 0
+        },
+        {
+          "label": "Hydrogen",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "What is the fastest land animal?",
+      "options": [
+        {
+          "label": "Lion",
+          "value": 0
+        },
+        {
+          "label": "Cheetah",
+          "value": 1
+        },
+        {
+          "label": "Leopard",
+          "value": 0
+        },
+        {
+          "label": "Gazelle",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "How many sides does a hexagon have?",
+      "options": [
+        {
+          "label": "5",
+          "value": 0
+        },
+        {
+          "label": "6",
+          "value": 1
+        },
+        {
+          "label": "7",
+          "value": 0
+        },
+        {
+          "label": "8",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "Which organ in the human body produces insulin?",
+      "options": [
+        {
+          "label": "Liver",
+          "value": 0
+        },
+        {
+          "label": "Kidney",
+          "value": 0
+        },
+        {
+          "label": "Pancreas",
+          "value": 1
+        },
+        {
+          "label": "Stomach",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "title": "What is the largest mammal on Earth?",
+      "options": [
+        {
+          "label": "African elephant",
+          "value": 0
+        },
+        {
+          "label": "Blue whale",
+          "value": 1
+        },
+        {
+          "label": "Sperm whale",
+          "value": 0
+        },
+        {
+          "label": "Giraffe",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "minPercentage": 0,
+      "maxPercentage": 39.99,
+      "label": "Trivia Beginner",
+      "description": "You're just getting started! Keep exploring to learn more fascinating facts."
+    },
+    {
+      "minPercentage": 40,
+      "maxPercentage": 69.99,
+      "label": "Knowledge Seeker",
+      "description": "You have a good foundation of general knowledge! Keep it up."
+    },
+    {
+      "minPercentage": 70,
+      "maxPercentage": 89.99,
+      "label": "Trivia Expert",
+      "description": "Impressive! You have excellent general knowledge across many topics."
+    },
+    {
+      "minPercentage": 90,
+      "maxPercentage": 100,
+      "label": "Trivia Master",
+      "description": "Outstanding! You're a true trivia champion with exceptional knowledge."
+    }
+  ]
+}
